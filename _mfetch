@@ -44,4 +44,7 @@ utcp
 vif
 vifu
 x509
-zarith
+https://github.com/mirage/Zarith/archive/refs/tags/1.14+dune+mirage1.tar.gz as zarith {
+  sha512 e7a6f27acfbedff9f3132de1306235143e266614793014c2e62a7dbb9e07673993bbb0a9375d3efb71228a2b7b7c12f4a6728b689b25df11cbcbc33d34422c76
+  sha256 915bd53ebb608729eb76b4e5bc0580090d8428fe919c9bf9a5dcd39f739b49f7
+}
