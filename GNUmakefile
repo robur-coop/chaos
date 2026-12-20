@@ -24,7 +24,11 @@ chaos.hvt: chaos.hvt.target
 	@echo " STRIP chaos.hvt"
 	@strip $@
 
-mchaos.install: chaos.hvt
+chaos.hvt.debug: chaos.hvt.target
+	@echo " COPY chaos.hvt"
+	@cp $(file < chaos.hvt.target) $@
+
+mchaos.install: chaos.hvt chaos.hvt.debug
 	@echo " GEN mchaos.install"
 	@ocaml install.ml > $@
 
@@ -35,6 +39,7 @@ clean:
 	if [ -d vendors ] ; then rm -fr vendors ; fi
 	rm -f chaos.hvt.target
 	rm -f chaos.hvt
+	rm -f chaos.hvt.debug
 	rm -f mchaos.install
 
 install: mchaos.intall
